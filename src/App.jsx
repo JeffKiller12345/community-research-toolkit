@@ -275,6 +275,293 @@ function References({ references }) {
   );
 }
 
+function ResearchOverview() {
+  const methods = [
+    ['Quantitative', 'Looks at numbers, such as how many people experience a problem.'],
+    ['Qualitative', 'Explores people’s experiences, often through interviews or discussions.'],
+    ['Mixed methods', 'Combines numbers and people’s experiences.'],
+    ['Observational', 'Observes what happens without assigning a treatment.'],
+    ['Experimental', 'Tests a change or treatment to see what difference it makes.'],
+    ['Systematic review', 'Brings together existing studies using a planned method.'],
+  ];
+  const involvement = [
+    ['Public involvement', 'Help shape what researchers study and how they carry out their research.'],
+    ['Public engagement', 'Learn about research, discuss findings and share ideas with researchers.'],
+    ['Participation', 'Choose to take part in a study, for example by completing a survey or attending an interview.'],
+  ];
+
+  return (
+    <div className="updated-section-content">
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">What is research and why does it matter?</h2>
+        <p className="pdf-intro">Research helps us answer questions and make decisions based on evidence.</p>
+        <div className="pdf-three-grid">
+          {[
+            ['Ask a question', 'Think about something you want to understand.'],
+            ['Gather information', 'Speak to people, carry out surveys or read existing studies.'],
+            ['Learn from it', 'Look at the findings and see what they tell you.'],
+          ].map(([title, text]) => (
+            <article className="pdf-rule-card" key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+        <div className="pdf-callout">
+          <strong>For example</strong>
+          <p>If people struggle to get GP appointments, research can help us understand why and what could improve access.</p>
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">Why research matters to communities</h2>
+        <p className="pdf-intro">Research can help us make better decisions and find solutions to everyday problems.</p>
+        <div className="pdf-impact-grid">
+          {[
+            ['Better care', 'Find out which services or treatments work and where they could improve.'],
+            ['Fairer access', 'Identify barriers linked to income, transport, housing, language or disability.'],
+            ['Informed choices', 'Use evidence to challenge misinformation and understand health decisions.'],
+          ].map(([title, text]) => (
+            <article className="pdf-impact-card" key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+        <div className="pdf-callout">
+          <strong>Example from the community</strong>
+          <p>If transport stops people attending GP appointments, research can explore the problem and help services respond.</p>
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">Different ways to carry out research</h2>
+        <p className="pdf-intro">The approach depends on what you want to find out.</p>
+        <div className="pdf-method-grid">
+          {methods.map(([title, text]) => (
+            <article className="pdf-method-card" key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">How can communities get involved?</h2>
+        <p className="pdf-intro">You do not need to be a researcher to contribute.</p>
+        <div className="pdf-impact-grid">
+          {involvement.map(([title, text]) => (
+            <article className="pdf-impact-card" key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+        <div className="pdf-callout">
+          <strong>Taking part is your choice</strong>
+          <p>You should receive clear information about the study, have the chance to ask questions and decide whether to take part.</p>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function ResearchQuestion() {
+  const questions = [
+    ['Broad topic', 'Exercise and mental health'],
+    ['Initial question', 'Does walking improve mental wellbeing?'],
+    ['Focused question', 'What barriers prevent older adults in disadvantaged communities from joining walking groups?'],
+  ];
+  const sources = [
+    ['NHS', 'Health information for the public', 'https://www.nhs.uk/'],
+    ['NIHR Evidence', 'Plain-language research summaries', 'https://evidence.nihr.ac.uk/'],
+    ['Cochrane', 'Reviews of research evidence', 'https://www.cochrane.org/'],
+    ['WHO', 'Global health information and reports', 'https://www.who.int/'],
+  ];
+  const papers = [
+    ['PubMed', 'Medical and health research papers', 'https://pubmed.ncbi.nlm.nih.gov/'],
+    ['Google Scholar', 'Research across many subjects', 'https://scholar.google.com/'],
+  ];
+  const trustQuestions = [
+    ['Who wrote it?', 'Are the authors or organisation credible?'],
+    ['When was it published?', 'Is the information still relevant?'],
+    ['How was it researched?', 'Are the methods and limitations explained?'],
+    ['Who took part?', 'Do the participants reflect the people you are interested in?'],
+    ['Who funded it?', 'Could an interest influence the findings?'],
+    ['What do other studies say?', 'Do other reliable sources report similar findings?'],
+  ];
+  const terms = [
+    ['Abstract', 'A short summary of the study.'],
+    ['Participants', 'People who take part in the study.'],
+    ['Methods', 'How the research was carried out.'],
+    ['Results', 'What the researchers found.'],
+    ['Conclusion', 'What the researchers think the findings mean.'],
+    ['Bias', 'Something that may unfairly influence the results.'],
+    ['Research gap', 'A question or issue that has not been fully explored.'],
+  ];
+
+  return (
+    <div className="updated-section-content">
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">What is your question?</h2>
+        <p className="pdf-intro">Has it been answered, and what makes yours different?</p>
+        <div className="question-ladder">
+          {questions.map(([label, text]) => (
+            <div className={`question-row ${label === 'Focused question' ? 'focused' : ''}`} key={label}>
+              <strong>{label}</strong>
+              <span>{text}</span>
+            </div>
+          ))}
+        </div>
+        <p className="pdf-bottom-note">A good question is clear, specific, relevant, realistic and does not assume the answer.</p>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">Has your question already been answered?</h2>
+        <p className="pdf-intro">Start by looking at what researchers have already found.</p>
+        <div className="search-steps">
+          {[
+            ['01', 'Write your question', 'Be clear about what you want to find out.'],
+            ['02', 'Choose your keywords', 'Use the main words, such as walking and mental health.'],
+            ['03', 'Search for evidence', 'Try a research website. Add a group, such as older adults, to narrow the search.'],
+            ['04', 'Read and compare', 'Start with the title and summary. Look for similar studies and differences in findings.'],
+          ].map(([number, title, text]) => (
+            <article key={number}>
+              <strong>{number}</strong>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+        <div className="pdf-callout">
+          <strong>Try this search</strong>
+          <p>walking AND “mental health” — use AND to combine ideas and OR for alternatives, such as depression OR anxiety.</p>
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">Where to look for reliable information</h2>
+        <p className="pdf-intro">These websites are useful starting points for health and care research.</p>
+        <div className="source-columns">
+          <div>
+            <h3>Clear summaries and evidence</h3>
+            {sources.map(([name, description, url]) => (
+              <a className="pdf-source-link" href={url} target="_blank" rel="noreferrer" key={name}>
+                <strong>{name} <span aria-hidden="true">↗</span></strong>
+                <span>{description}</span>
+              </a>
+            ))}
+          </div>
+          <div>
+            <h3>Original research papers</h3>
+            {papers.map(([name, description, url]) => (
+              <a className="pdf-source-link" href={url} target="_blank" rel="noreferrer" key={name}>
+                <strong>{name} <span aria-hidden="true">↗</span></strong>
+                <span>{description}</span>
+              </a>
+            ))}
+            <p className="source-note">Search engines do not guarantee quality. Look for free full text or a plain-language summary.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">A real research example</h2>
+        <p className="pdf-intro">Does walking improve adult mental health?</p>
+        <div className="research-stats">
+          <div><strong>75</strong><span>randomised trials</span></div>
+          <div><strong>8,636</strong><span>participants</span></div>
+        </div>
+        <div className="pdf-result-grid">
+          <article>
+            <h3>What did researchers find?</h3>
+            <p>On average, walking reduced depression and anxiety symptoms compared with inactive groups.</p>
+          </article>
+          <article>
+            <h3>What are the limitations?</h3>
+            <p>Results varied, with no clear advantage over active comparison groups.</p>
+          </article>
+        </div>
+        <div className="pdf-callout">
+          <strong>What could we ask next?</strong>
+          <p>What stops older adults in disadvantaged communities from joining walking groups? Check whether this has already been studied.</p>
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">What makes your research different?</h2>
+        <p className="pdf-intro">A new study does not always need a completely new topic.</p>
+        <div className="pdf-impact-grid">
+          {[
+            ['Different people', 'Explore a group whose experiences may have been overlooked.'],
+            ['Different place', 'Look at a particular community or local service.'],
+            ['Different perspective', 'Ask a new question about the same issue.'],
+            ['Different approach', 'Use a different method or check whether earlier findings still apply.'],
+          ].map(([title, text]) => (
+            <article className="pdf-impact-card" key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+        <div className="pdf-callout">
+          <strong>Example: GP access</strong>
+          <p>What difficulties do people with limited English experience when booking GP appointments? Check existing research before claiming a gap.</p>
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">Can I trust what I find?</h2>
+        <p className="pdf-intro">Before using a source, ask yourself these questions.</p>
+        <div className="pdf-trust-grid">
+          {trustQuestions.map(([title, text]) => (
+            <article key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+        <div className="pdf-callout">
+          <p>Peer review helps, but does not guarantee a study is correct. Be cautious of claims that sound too good to be true.</p>
+        </div>
+      </section>
+
+      <section className="pdf-feature-block">
+        <h2 className="pdf-section-title">Common words you’ll see</h2>
+        <p className="pdf-intro">Research papers often use unfamiliar terms. Here is what they mean.</p>
+        <div className="term-cards">
+          {terms.map(([title, text]) => (
+            <article key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="pdf-feature-block pdf-next-action">
+        <h2 className="pdf-section-title">Have a go</h2>
+        <p className="pdf-intro">Try these steps with an issue that matters to you or your community.</p>
+        <div className="search-steps">
+          {[
+            ['01', 'Ask a question', 'What would you like to understand or improve?'],
+            ['02', 'Find evidence', 'Search for existing research using one of the websites.'],
+            ['03', 'Check the evidence', 'What has already been found? Can you trust it?'],
+            ['04', 'Refine your question', 'What is still unclear? What could you explore differently?'],
+          ].map(([number, title, text]) => (
+            <article key={number}>
+              <strong>{number}</strong>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
+
 function SectionPage({ section, onNavigate }) {
 
   return (
@@ -302,6 +589,10 @@ function SectionPage({ section, onNavigate }) {
               <div className="article-lead"><ContentBlocks content={section.content} /></div>
               <WordBank categories={section.terms} />
             </>
+          ) : section.id === 'section-1' ? (
+            <ResearchOverview />
+          ) : section.id === 'section-2' ? (
+            <ResearchQuestion />
           ) : (
             <ContentBlocks content={section.content} collapsibleSections={section.id === 'section-5'} />
           )}
