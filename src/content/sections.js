@@ -241,7 +241,9 @@ There are 2 important types of hypothesis for both experimental and correlationa
     source: 'heading3and4.pdf',
     content: `## Meet the Research Community: Mapping Health Researchers and Institutes Across South Yorkshire
 
-Figure 1: Map Image generated using Gemini. Links: Map of Health Research Insitiutes.pdf
+![Map of health researchers and institutes across South Yorkshire](/source-documents/partnership-map.png)
+
+Figure 1: Map Image generated using Gemini. [Links to Health Research Institutes (pdf)](/source-documents/healthresearchlinks.pdf)
 
 Aside from academic institutions you might want to form new community partners with local groups to help with your research project.
 
@@ -302,12 +304,6 @@ You have got findings from your study, whether they proved your hypotheses or no
 
 There are a few ways to share your findings each with their own purpose:
 
-- Poster presentations
-- Oral presentations
-- Journal articles
-- Community forums and events
-- Accessible and creative media
-
 ## Poster presentations
 
 ### What is a poster presentation?
@@ -334,10 +330,10 @@ A good structure to follow:
 
 ### Sources and useful links (updated as of 15/12/2026)
 
-- Poster Presentation Design Guidelines – A 6-part visual guide covering essential poster elements, layout, typography, colors, and data visualization.
-- How to Design a Poster Presentation That Makes Your Research Stand Out – A detailed, ~30-minute deep dive into crafting engaging, story-driven conference posters.
-- How to Make an Academic Poster in PowerPoint (No Graphic Design Skills Needed) – A step-by-step video walkthrough on building a poster from scratch in PowerPoint.
-- How to Design a Research Poster? Dos and Don'ts with Examples – A ~10-minute video explaining what poster presentations are, complete with practical tips and examples.
+- [Poster Presentation Design Guidelines](https://www.theonlinescientist.com/poster-guidelines/?googsrc=ai-uk#1) – A 6-part visual guide covering essential poster elements, layout, typography, colors, and data visualization.
+- [How to Design a Poster Presentation That Makes Your Research Stand Out](https://www.theonlinescientist.com/design-poster-presentation-for-your-research/?googsrc=ai-uk) – A detailed, ~30-minute deep dive into crafting engaging, story-driven conference posters.
+- [How to Make an Academic Poster in PowerPoint (No Graphic Design Skills Needed)](https://www.youtube.com/watch?v=r6jJPT_dr3k&vl=en&googsrc=ai-uk) – A step-by-step video walkthrough on building a poster from scratch in PowerPoint.
+- [How to Design a Research Poster? Dos and Don'ts with Examples](https://www.youtube.com/watch?v=1y2OGohQGvo&googsrc=ai-uk) – A ~10-minute video explaining what poster presentations are, complete with practical tips and examples.
 
 ## Oral presentations
 
@@ -378,10 +374,10 @@ A good slide structure to follow:
 
 ### Sources and useful links (updated as of 15/12/2026)
 
-- Designing Effective Scientific Presentations (YouTube) – A comprehensive 42 min video walkthrough by Dr. Susan McConnell on slide layout, readable fonts, visual clarity, and engaging delivery. Timestamps for specific sections available.
-- Giving Presentations - University of Reading - Guide to giving presentations with tips and how to handle nerves.
-- Public Involvement Front Door – Disseminating Your Findings – Practical UK guidance on sharing research in plain language.
-- Harvard Medical School – Seven Tips for Creating Powerful Oral Presentations – A short, readable guide on shaping your talk as a story, simplifying sentences for listeners, and using clear signposts.
+- [Designing Effective Scientific Presentations (YouTube)](https://www.youtube.com/watch?v=Hp7Id3Yb9XQ) – A comprehensive 42 min video walkthrough by Dr. Susan McConnell on slide layout, readable fonts, visual clarity, and engaging delivery. Timestamps for specific sections available.
+- [Giving Presentations - University of Reading](https://libguides.reading.ac.uk/presentations/delivering) - Guide to giving presentations with tips and how to handle nerves.
+- [Public Involvement Front Door – Disseminating Your Findings](https://www.publicinvolvement.co.uk/disseminate) – Practical UK guidance on sharing research in plain language.
+- [Harvard Medical School – Seven Tips for Creating Powerful Oral Presentations](https://learn.hms.harvard.edu/insights/all-insights/seven-tips-creating-powerful-oral-presentations) – A short, readable guide on shaping your talk as a story, simplifying sentences for listeners, and using clear signposts.
 
 ## Journal articles
 
@@ -417,9 +413,9 @@ Most health and social care articles follow a standard layout so readers know wh
 
 ### Sources and useful links (updated as of 15/12/2026)
 
-- NIHR Guidance on Co-Producing a Research Project – Core principles for sharing power, agreeing on roles, and giving fair recognition when community organisations and academic researchers work and publish together.
-- Elsevier Researcher Academy: Writing for Research – Free, beginner-friendly modules and tips on structuring a paper, writing clear sections, and navigating the peer-review process.
-- Edinburgh University - Writing a journal article - Guidance on how to write a manuscript and navigate choosing journals.
+- [NIHR Guidance on Co-Producing a Research Project](https://www.learningforinvolvement.org.uk/content/resource/nihr-guidance-on-co-producing-a-research-project/) – Core principles for sharing power, agreeing on roles, and giving fair recognition when community organisations and academic researchers work and publish together.
+- [Elsevier Researcher Academy: Writing for Research](https://researcheracademy.elsevier.com/writing-research?stage=12) – Free, beginner-friendly modules and tips on structuring a paper, writing clear sections, and navigating the peer-review process.
+- [Edinburgh University - Writing a journal article](https://edinburghuniversitypress.com/publish-with-us/early-career-researcher-hub/writing-a-journal-article) - Guidance on how to write a manuscript and navigate choosing journals.
 
 ## Community forums and events
 
@@ -489,16 +485,16 @@ Different audiences engage with information in different ways. Matching your for
 
 ### Examples
 
-- NIHR Evidence: Decision Aid for Pregnant Women with High Blood Pressure – A co-designed plain-English summary and visual decision aid created so women with lower literacy or English as an additional language can weigh treatment options alongside their clinicians.
-- NIHR Yorkshire and Humber PSRC: Safe Care for People with Learning Disabilities in Hospital (Easy Read PDF) – A regional Yorkshire and Humber example pairing short, jargon-free sentences with supportive imagery to explain hospital safety findings.
-- Transformation Partners in Health and Care (NHS): Translated Health and Vaccination Materials Library – A hub of multilingual leaflets, social media graphics, and videos in over 15 community languages (including Arabic, Bengali, Farsi, Polish, Punjabi, Romanian, Somali, and Urdu), developed with Doctors of the World and community partners.
-- University of Plymouth: FIND ME – My Dementia Guide for Children (Comic) – A co-created comic book translating young-onset dementia research into an accessible story for children and families.
+- [NIHR Evidence: Decision Aid for Pregnant Women with High Blood Pressure](https://evidence.nihr.ac.uk/alert/decision-aid-helps-pregnant-women-with-high-blood-pressure/) – A co-designed plain-English summary and visual decision aid created so women with lower literacy or English as an additional language can weigh treatment options alongside their clinicians.
+- [NIHR Yorkshire and Humber PSRC: Safe Care for People with Learning Disabilities in Hospital (Easy Read PDF)](https://psrc-yh.nihr.ac.uk/wp-content/uploads/2021/10/Easy-Read-Summary-October-2021.pdf) – A regional Yorkshire and Humber example pairing short, jargon-free sentences with supportive imagery to explain hospital safety findings.
+- [Transformation Partners in Health and Care (NHS): Translated Health and Vaccination Materials Library](https://www.transformationpartners.nhs.uk/programmes/homeless-health/covid-vaccination-toolkit-for-homeless-health/translated-materials/) – A hub of multilingual leaflets, social media graphics, and videos in over 15 community languages (including Arabic, Bengali, Farsi, Polish, Punjabi, Romanian, Somali, and Urdu), developed with Doctors of the World and community partners.
+- [University of Plymouth: FIND ME – My Dementia Guide for Children (Comic)](https://www.plymouth.ac.uk/news/comic-to-help-young-people-better-understand-dementia) – A co-created comic book translating young-onset dementia research into an accessible story for children and families.
 
 ### Sources and useful links (updated as of 16/12/2026)
 
-- NIHR Plain English Summaries Guidance – Practical rules, real examples, and readability tools from the National Institute for Health and Care Research for writing clear, jargon-free research summaries.
-- HRA Writing a Plain Language (Lay) Summary – Step-by-step guidance from the Health Research Authority on what to include when sharing study results back with participants and the public.
-- Mencap: Make It Clear – A Guide to Making Information Easy to Read and Understand – Essential advice co-produced with people with learning disabilities covering layout, font sizes, colours, and how to pair pictures with text.`,
+- [NIHR Plain English Summaries Guidance](https://www.nihr.ac.uk/about-us/who-we-are/policies-and-guidelines/plain-english-summaries) – Practical rules, real examples, and readability tools from the National Institute for Health and Care Research for writing clear, jargon-free research summaries.
+- [HRA Writing a Plain Language (Lay) Summary](https://www.hra.nhs.uk/planning-and-improving-research/best-practice/writing-plain-language-lay-summary-your-research-findings/) – Step-by-step guidance from the Health Research Authority on what to include when sharing study results back with participants and the public.
+- [Mencap: Make It Clear – A Guide to Making Information Easy to Read and Understand](https://www.apictureofhealth.southwest.nhs.uk/wp-content/uploads/easy-read-tools/Make_It_Clear1.pdf?googsrc=ai-uk) – Essential advice co-produced with people with learning disabilities covering layout, font sizes, colours, and how to pair pictures with text.`,
     references: [
       ['Poster Presentation Design Guidelines', 'https://www.theonlinescientist.com/poster-guidelines/?googsrc=ai-uk#1'],
       ['How to Design a Poster Presentation That Makes Your Research Stand Out', 'https://www.theonlinescientist.com/design-poster-presentation-for-your-research/?googsrc=ai-uk'],

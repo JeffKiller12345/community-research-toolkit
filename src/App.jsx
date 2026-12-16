@@ -73,9 +73,28 @@ function Brand({ onClick }) {
   );
 }
 
+function renderInline(text) {
+  return text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!link) return part;
+    return (
+      <a className="inline-link" key={i} href={link[2]} target="_blank" rel="noreferrer">
+        {link[1]}
+      </a>
+    );
+  });
+}
+
 function renderContentBlock(block, index) {
   const lines = block.split('\n').map((line) => line.trim()).filter(Boolean);
-
+  const image = lines.length === 1 && lines[0].match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+  if (image) {
+    return (
+      <a key={index} href={image[2]} target="_blank" rel="noreferrer">
+        <img className="content-image" src={image[2]} alt={image[1]} />
+      </a>
+    );
+  }
   if (lines.every((line) => line.startsWith('|'))) {
     const rows = lines.map((line) =>
       line
@@ -93,7 +112,7 @@ function renderContentBlock(block, index) {
           </thead>
           <tbody>
             {body.map((row, rowIndex) => (
-              <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{cell}</td>)}</tr>
+              <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{renderInline(cell)}</td>)}</tr>
             ))}
           </tbody>
         </table>
@@ -111,7 +130,7 @@ function renderContentBlock(block, index) {
   if (lines.every((line) => /^[-*]\s/.test(line))) {
     return (
       <ul className="content-list" key={index}>
-        {lines.map((line, lineIndex) => <li key={lineIndex}>{line.replace(/^[-*]\s+/, '')}</li>)}
+        {lines.map((line, lineIndex) => <li key={lineIndex}>{renderInline(line.replace(/^[-*]\s+/, ''))}</li>)}
       </ul>
     );
   }
@@ -119,12 +138,12 @@ function renderContentBlock(block, index) {
   if (lines.every((line) => /^\d+\.\s/.test(line))) {
     return (
       <ol className="content-list" key={index}>
-        {lines.map((line, lineIndex) => <li key={lineIndex}>{line.replace(/^\d+\.\s+/, '')}</li>)}
+        {lines.map((line, lineIndex) => <li key={lineIndex}>{renderInline(line.replace(/^\d+\.\s+/, ''))}</li>)}
       </ol>
     );
   }
 
-  return <p key={index}>{lines.join(' ')}</p>;
+  return <p key={index}>{renderInline(lines.join(' '))}</p>;
 }
 
 function ContentBlocks({ content, collapsibleSections = false }) {
