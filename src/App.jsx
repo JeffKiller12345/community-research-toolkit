@@ -235,7 +235,7 @@ function WordBank({ categories }) {
   );
 }
 
-function References({ references, source }) {
+function References({ references }) {
   return (
     <aside className="references">
       <div className="references-heading">
@@ -252,17 +252,11 @@ function References({ references, source }) {
           </li>
         ))}
       </ol>
-      {source && (
-        <a className="source-download" href={`/source-documents/${source}`} download>
-          Read the original source document <Arrow />
-        </a>
-      )}
     </aside>
   );
 }
 
 function SectionPage({ section, onNavigate }) {
-  const sourceUrl = `/source-documents/${section.source}`;
 
   return (
     <main className="section-page" id={section.id}>
@@ -279,10 +273,6 @@ function SectionPage({ section, onNavigate }) {
           <h1>{section.title}</h1>
           {section.originalHeading && <p className="original-heading">{section.originalHeading}</p>}
           <p className="section-deck">{section.deck}</p>
-          <a className="source-pill" href={sourceUrl} download>
-            <span className="source-dot" />
-            Based on the supplied toolkit guide
-          </a>
         </div>
       </section>
 
@@ -304,7 +294,7 @@ function SectionPage({ section, onNavigate }) {
               <span className="framework-action">Download the full guide <Arrow /></span>
             </a>
           )}
-          <References references={section.references} source={section.source} />
+          <References references={section.references} />
         </article>
         <aside className="section-aside" aria-label="Pathway navigation">
           <div className="aside-card">

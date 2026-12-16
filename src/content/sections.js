@@ -236,7 +236,7 @@ There are 2 important types of hypothesis for both experimental and correlationa
     id: 'section-4',
     number: '04',
     pathway: 'Find partners',
-    title: 'Make your partnership work',
+    title: 'How to find partners?',
     deck: 'Build trust, share the work and make your collaboration workable for everyone involved.',
     source: 'heading3and4.pdf',
     content: `## Meet the Research Community: Mapping Health Researchers and Institutes Across South Yorkshire
